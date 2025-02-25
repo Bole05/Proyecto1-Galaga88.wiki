@@ -1,0 +1,7 @@
+Narrative structure: 
+
+Analysis of each level: There will be two levels in the game in total, in each level there will be collision, but the difficulty of the two levels will be different. In the first level there will only be two types of simple enemies and their movement and shooting speeds will be slow. In the second level there will be 4 types of simple enemies and a final boss that must be defeated to win the game, in this level the movement and shooting speeds will increase.
+
+Gameplay: The main mechanic of the game is to move the ship left or right and shoot when we press the space key. The main rule of the game is to defeat the boss to win. Several objects will have to be defined, the first is the player who will be a ship, the second object is the enemies, then the walls or the ends of the game will have to be defined, then the score and the health, later the boss will have to be defined which will be different from the simple enemies and finally the shooting paddles have to be defined.
+
+Controls: The game controls are operated only with the keyboard, there are only three controls during the game, the arrow key that points to the left and the one that points to the right and the space key, the arrow keys are used to move the character in both directions, left or right, and the space key is used to shoot.

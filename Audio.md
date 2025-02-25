@@ -1,0 +1,3 @@
+Music: On the start screen there will be immersive, epic and atmospheric music. During the game there will be exciting, energetic and pulsating music. When you lose the game there will be sober and melancholic music. When you win the game there will be triumphant, exciting and rewarding music.
+
+FX: gunshot sound effect, simple enemy defeat sound effect, final boss defeat sound effect, sound effect when you are attacked, sound effect when you press the start button, movement sound effect, sound effect when the boss appears.

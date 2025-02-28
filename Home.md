@@ -17,8 +17,8 @@ Students involved: *  Yangfeng Xu - Github: yangfeng-xu - responsabilities: game
 
 ***
 
-Index of sections: 1. # General analysis
-                   2. ## Design
+Index of sections: 1. General analysis
+                   2. Design
                    3. UI
                    4. Audio
                    5. Art

@@ -1,5 +1,7 @@
 Welcome to the Galaga-Project wiki!
 
+***
+
 Game title : Galaga 88
 
 Game description: Galaga '88 is a classic vertical shoot-'em-up arcade game by Namco, released in 1988 as a sequel to Galaga (1981) and Galaga '90. It features improved graphics, innovative mechanics, and unique power-ups. Players control a spaceship, battling waves of aliens while collecting power-ups to boost firepower and transform their ship. With its challenging gameplay, it tests players' skills and reflexes in their quest for high scores(Wikipedia, 2024) (Fandom, 2021).
@@ -17,6 +19,3 @@ Index of sections: 1. General analysis
 
 References: * Fandom. (2021, 04 20). Galaga '88. Galaga '88. Retrieved 02 25, 2025, from https://galaxian.fandom.com/wiki/Galaga_%2788
             * Wikipedia. (2024, 10 16). Galaga '88. Wikipedia. Retrieved February 25, 2025, from https://en.wikipedia.org/wiki/Galaga_%2788
-
-
-

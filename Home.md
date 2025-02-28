@@ -1,4 +1,4 @@
-# Welcome to the Galaga-Project wiki!
+Welcome to the Galaga-Project wiki!
 
 Game title : Galaga 88
 

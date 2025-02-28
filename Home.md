@@ -1,4 +1,4 @@
-Welcome to the Galaga-Project wiki!
+**Welcome to the Galaga-Project wiki!**
 
 ***
 
@@ -11,9 +11,9 @@ Game description: Galaga '88 is a classic vertical shoot-'em-up arcade game by N
 
 ***
 
-Students involved: * Yangfeng Xu - Github: yangfeng-xu - responsabilities: game programmer and team lead
-                   * Bole Wu - Github: Bole05 - responsalities: game programmer and game musician
-                   * Jiarun Li - Github: Nick1 - responsabilities: game design
+Students involved: *  Yangfeng Xu - Github: yangfeng-xu - responsabilities: game programmer and team lead
+                   *  Bole Wu - Github: Bole05 - responsalities: game programmer and game musician
+                   *  Jiarun Li - Github: Nick1 - responsabilities: game design
 
 ***
 

@@ -1,4 +1,4 @@
-Welcome to the Proyecto1-Galaga88 wiki!
+# Welcome to the Proyecto1-Galaga88 wiki!
 
 Game title : Galaga 88
 

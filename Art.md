@@ -6,6 +6,14 @@ Level art: Level tileset ready to be used as a PNG.
 
 Here we have a series of images
 
-The principal player that is a nave   ![](https://github.com/Bole05/Proyecto1-Galaga88/blob/main/resources/Player%20principal.png)
+Spaceship skins__![](https://github.com/Bole05/Proyecto1-Galaga88/blob/main/resources/Player%20principal.png)
+![](https://github.com/Bole05/Proyecto1-Galaga88/blob/main/resources/Arcade%20-%20Galaga%20Arrangement%20-%20Galaga%20Fighter.png)
+![](https://github.com/Bole05/Proyecto1-Galaga88/blob/main/resources/Custom%20Edited%20-%20Galaga%20Customs%20-%20Galaga88%20Namco%20High-Style.png)
 
-The level background    ![](https://github.com/Bole05/Proyecto1-Galaga88/blob/main/resources/fonda%20galaga%20fabricas.png)
+A series of simple enemies__![](https://github.com/Bole05/Proyecto1-Galaga88/blob/main/resources/Wii%20-%20Kotoba%20no%20Puzzle%20Mojipittan%20Wii%20Deluxe%20JPN%20-%20Galaga.png)
+
+Boss skin__![](https://github.com/Bole05/Proyecto1-Galaga88/blob/main/resources/Arcade%20-%20Galaga%20Arrangement%20-%20King%20Galaspark.png)
+
+A series of levels backgrounds__![](https://github.com/Bole05/Proyecto1-Galaga88/blob/main/resources/Arcade%20-%20Galaga%20Arrangement%20-%20Level%20Backgrounds.png)
+
+Other resources__![](https://github.com/Bole05/Proyecto1-Galaga88/blob/main/resources/Game%20Boy%20Advance%20-%20Namco%20Museum%2050th%20Anniversary%20-%20Galaga.png)

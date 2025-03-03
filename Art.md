@@ -3,3 +3,4 @@ Mood analysis: Game art will be sci-fi with pixel tone
 Sprites: All sprite sheets must be PNG with transparency
 
 Level art: Level tileset ready to be used as a PNG.
+![](resources/Player principal.png)

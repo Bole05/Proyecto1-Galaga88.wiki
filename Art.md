@@ -4,3 +4,4 @@ Sprites: All sprite sheets must be PNG with transparency
 
 Level art: Level tileset ready to be used as a PNG.
 ![](https://github.com/Bole05/Proyecto1-Galaga88/blob/main/resources/Player%20principal.png)
+![](https://github.com/Bole05/Proyecto1-Galaga88/blob/main/resources/fonda%20galaga%20fabricas.png)

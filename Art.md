@@ -6,6 +6,6 @@ Level art: Level tileset ready to be used as a PNG.
 
 Here we have a series of images
 
-The principal player that is a nave![](https://github.com/Bole05/Proyecto1-Galaga88/blob/main/resources/Player%20principal.png)
+The principal player that is a nave   ![](https://github.com/Bole05/Proyecto1-Galaga88/blob/main/resources/Player%20principal.png)
 
-The level background ![](https://github.com/Bole05/Proyecto1-Galaga88/blob/main/resources/fonda%20galaga%20fabricas.png)
+The level background    ![](https://github.com/Bole05/Proyecto1-Galaga88/blob/main/resources/fonda%20galaga%20fabricas.png)

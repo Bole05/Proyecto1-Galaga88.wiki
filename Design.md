@@ -7,7 +7,8 @@ Player's Role: The player controls a lone fighter spacecraft, shooting down enem
 Goal: The goal is to progress through waves of enemies, defeat increasingly difficult foes, and achieve the highest score. There is no final victory, as the game loops without a clear conclusion.
 
 * The 1988 Reboot: Released as a sequel and remake of the original Galaga and Galaxian games, Galaga '88 takes place seven years after the events of the original, with evolved aliens and more intense attacks, but the core premise remains: defend the galaxy from the alien forces. 
-https://github.com/Bole05/Proyecto1-Galaga88/blob/main/resources/galaga88%20portada.png
+
+<img src="https://github.com/Bole05/Proyecto1-Galaga88/blob/main/resources/galaga88%20portada.png" width="1500" height="600">
 ***
 
 **Analysis of each level:** There will be two levels in the game in total, in each level there will be collision, but the difficulty of the two levels will be different. In the first level there will only be two types of simple enemies and their movement and shooting speeds will be slow. In the second level there will be 4 types of simple enemies and a final boss that must be defeated to win the game, in this level the movement and shooting speeds will increase.

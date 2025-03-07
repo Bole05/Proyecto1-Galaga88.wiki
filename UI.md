@@ -16,3 +16,5 @@ HUD Analysis: * Score: Displays the current score at the top of the screen.
 ***
 
 Sprite sheet of all the UI elements:
+
+![](https://github.com/Bole05/Proyecto1-Galaga88/blob/main/resources/Arcade%20-%20Galaga%20-%20General%20Sprites.png)
